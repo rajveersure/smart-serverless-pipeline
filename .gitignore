@@ -1,0 +1,13 @@
+.aws/
+*.log
+.env
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.zip
+
+# Test files
+testfile.txt
